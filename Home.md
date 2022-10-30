@@ -23,7 +23,7 @@ API with spigot/paper support for creating GUIs, menus, etc. with ease.
 - Dependency system
 
 ## Supported Versions
-1.12.2 <-> 1.17.1
+1.12.2 <-> 1.19
 
 Java 17+
 
