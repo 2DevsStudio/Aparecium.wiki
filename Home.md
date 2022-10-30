@@ -1,7 +1,7 @@
-## Description:
+## Description
 API with spigot/paper support for creating GUIs, menus, etc. with ease.
 
-## Functionalities:
+## Functionalities
 - Item system
   * Items with custom model data, nbt tags, enchants, lore, name, etc.
   * Items with custom textures (from url, file or resource)
@@ -27,19 +27,19 @@ API with spigot/paper support for creating GUIs, menus, etc. with ease.
 
 Java 17+
 
-## Permissions:
+## Permissions
 
 
 
-## Commands:
+## Commands
 - `/FOA reload` - Reload Plugin
 - `/FOA give {player} {charges}` - Give target player orb with specific amount of charges
 
 
-## Preview:
+## Preview
 You can watch preview video right [here](https://www.youtube.com/watch?v=Q4JXtKb_AQE)!
 
-## Configuration:
+## Configuration
 
 ```yaml
 # in sec time
